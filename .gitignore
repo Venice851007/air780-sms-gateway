@@ -1,0 +1,21 @@
+# macOS / Finder / AppleDouble
+.DS_Store
+._*
+Thumbs.db
+
+# 含真实飞书 Webhook 与签名密钥的本地配置（严禁提交）
+src/config.lua
+
+# 本地头像或个人测试素材（防止泄露手机号等隐私）
+sms_assistant_avatar*.jpg
+sms_assistant_avatar*.png
+
+# 本地固件与烧录工具二进制产物
+firmware/*.soc
+firmware/*.bin
+firmware/*.zip
+firmware/backup/
+firmware/Air780EPM/
+tools/luatos-cli/
+tools/bin/
+*.log
